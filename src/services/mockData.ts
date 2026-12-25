@@ -1,0 +1,190 @@
+import { MediaAsset, Project } from '../types/portfolio';
+
+export const INITIAL_MEDIA: MediaAsset[] = [
+  {
+    filename: 'fintech-cover.jpg',
+    url: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80',
+    size: 245000,
+    uploadedAt: '2026-01-10T10:00:00Z',
+  },
+  {
+    filename: 'fintech-flow.jpg',
+    url: 'https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=1200&q=80',
+    size: 198000,
+    uploadedAt: '2026-01-10T10:05:00Z',
+  },
+  {
+    filename: 'mobile-screen-1.jpg',
+    url: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=80',
+    size: 164000,
+    uploadedAt: '2026-01-10T10:10:00Z',
+  },
+  {
+    filename: 'packaging-cover.jpg',
+    url: 'https://images.unsplash.com/photo-1635405074683-96d6921a2a68?auto=format&fit=crop&w=1400&q=80',
+    size: 312000,
+    uploadedAt: '2026-01-12T14:20:00Z',
+  },
+  {
+    filename: 'brand-grid-1.jpg',
+    url: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80',
+    size: 185000,
+    uploadedAt: '2026-01-12T14:22:00Z',
+  },
+  {
+    filename: 'brand-grid-2.jpg',
+    url: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=900&q=80',
+    size: 210000,
+    uploadedAt: '2026-01-12T14:25:00Z',
+  },
+];
+
+export const INITIAL_PROJECTS: Project[] = [
+  {
+    id: 'proj-1',
+    slug: 'bnpl-checkout-redesign',
+    title: 'BNPL Checkout & Credit Experience',
+    subtitle: 'Simplifying multi-step installment checkout and credit verification for a high-volume e-commerce platform.',
+    coverImage: INITIAL_MEDIA[0].url,
+    tags: ['UI/UX', 'Product Design', 'Design System'],
+    status: 'published',
+    showOnHomepage: true,
+    homepageOrder: 0,
+    externalLinks: [
+      { id: 'l1', label: 'Figma Prototype', url: 'https://figma.com', platform: 'figma' },
+      { id: 'l2', label: 'Live Product', url: 'https://example.com', platform: 'live' },
+    ],
+    updatedAt: '2026-02-01T12:00:00Z',
+    blocks: [
+      {
+        id: 'b1',
+        order: 0,
+        dir: 'ltr',
+        type: 'heading',
+        level: 'h2',
+        text: '01. The Challenge',
+      },
+      {
+        id: 'b2',
+        order: 1,
+        dir: 'ltr',
+        type: 'paragraph',
+        text: 'Users dropped off at a 42% rate during the credit eligibility step because interest rates, monthly installments, and required documents were scattered across four disconnected screens.',
+      },
+      {
+        id: 'b3',
+        order: 2,
+        dir: 'ltr',
+        type: 'bullet_list',
+        title: 'Key Friction Points Identified',
+        items: [
+          'Unclear breakdown of down payment vs. monthly installment schedule.',
+          'No real-time feedback when uploading identity verification documents.',
+          'Inconsistent button hierarchy between desktop web and mobile webview.',
+        ],
+      },
+      {
+        id: 'b4',
+        order: 3,
+        dir: 'ltr',
+        type: 'media_layout',
+        imageUrl: INITIAL_MEDIA[1].url,
+        aspectRatio: '4/3',
+        imageTitle: 'Unified Checkout Flow',
+        imageDescription: 'Consolidating plan selection and instant credit estimation into a single interactive panel.',
+        layout: 'media-left',
+        sideContentType: 'step_list',
+        sideSteps: [
+          {
+            id: 's1',
+            heading: 'Audit & Funnel Analytics',
+            description: 'Mapped every drop-off point across 30 days of checkout sessions.',
+          },
+          {
+            id: 's2',
+            heading: 'Modular Calculator Component',
+            description: 'Built a real-time slider showing transparent monthly totals before login.',
+          },
+          {
+            id: 's3',
+            heading: 'Usability Validation',
+            description: 'Tested with 12 returning shoppers, cutting average task time by 38%.',
+          },
+        ],
+      },
+      {
+        id: 'b5',
+        order: 4,
+        dir: 'rtl',
+        type: 'paragraph',
+        text: 'نکته بومی‌سازی: در نسخه فارسی محصول، تمام اعداد، جداکننده‌های ریال/تومان و سلسله‌مراتب تایپوگرافی با فونت وزیرمتن بهینه‌سازی شد تا خوانایی جدول اقساط در نمایشگرهای موبایل حداکثر باشد.',
+      },
+    ],
+  },
+  {
+    id: 'proj-2',
+    slug: 'botanical-packaging-system',
+    title: 'Botanical Artisanal Food Packaging',
+    subtitle: 'A tactile visual identity and modular label system for organic honey and fruit preserves.',
+    coverImage: INITIAL_MEDIA[3].url,
+    tags: ['Graphic Design', 'Packaging', 'Branding'],
+    status: 'published',
+    showOnHomepage: true,
+    homepageOrder: 1,
+    externalLinks: [
+      { id: 'l3', label: 'Instagram Showcase', url: 'https://instagram.com', platform: 'instagram' },
+      { id: 'l4', label: 'Behance Case Study', url: 'https://behance.net', platform: 'behance' },
+    ],
+    updatedAt: '2026-02-10T09:30:00Z',
+    blocks: [
+      {
+        id: 'b2-1',
+        order: 0,
+        dir: 'ltr',
+        type: 'heading',
+        level: 'h2',
+        text: 'Visual Direction & Grid System',
+      },
+      {
+        id: 'b2-2',
+        order: 1,
+        dir: 'ltr',
+        type: 'paragraph',
+        text: 'Designed a scalable label architecture that preserves strict shelf consistency across jars, pouches, and gift boxes while giving each flavor a distinct pastel palette and custom monochrome botanical illustration.',
+      },
+      {
+        id: 'b2-3',
+        order: 2,
+        dir: 'ltr',
+        type: 'step_list',
+        title: 'Production Workflow',
+        steps: [
+          { id: 'ps1', heading: 'Dieline & Print Constraints', description: 'Calibrated bleed, foil stamping zones, and matte uncoated paper tolerances.' },
+          { id: 'ps2', heading: 'Illustration System', description: 'Created high-contrast ink illustrations scalable from 30mm jar seals to A4 posters.' },
+        ],
+      },
+      {
+        id: 'b2-4',
+        order: 3,
+        dir: 'ltr',
+        type: 'image_grid',
+        columns: 2,
+        aspectRatio: '4/5',
+        images: [
+          {
+            id: 'g1',
+            imageUrl: INITIAL_MEDIA[4].url,
+            title: 'Studio Packaging Mockup',
+            description: 'Natural lighting pass preserving true label proportions and matte texture.',
+          },
+          {
+            id: 'g2',
+            imageUrl: INITIAL_MEDIA[5].url,
+            title: 'Color & Texture Palette',
+            description: 'Seasonal pastel system mapped across the entire product line.',
+          },
+        ],
+      },
+    ],
+  },
+];
