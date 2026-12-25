@@ -1,0 +1,17 @@
+name = "portfolio-cms"
+compatibility_date = "2024-12-01"
+pages_build_output_dir = "dist"
+
+# Cloudflare D1 (SQLite) Database Binding
+# Create via: npx wrangler d1 create portfolio-db
+# Then replace database_id below with the returned ID
+[[d1_databases]]
+binding = "DB"
+database_name = "portfolio-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# Cloudflare R2 Bucket Binding for visual assets (/assets folder)
+# Create via: npx wrangler r2 bucket create portfolio-assets
+[[r2_buckets]]
+binding = "ASSETS_BUCKET"
+bucket_name = "portfolio-assets"
